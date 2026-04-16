@@ -110,3 +110,10 @@ Both services accept the same request shape and return the same response shape. 
 ## License
 
 MIT. See `LICENSE`.
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 記事: https://sen.ltd/portfolio/articles/markdown-render/
+- 📝 dev.to: https://dev.to/sendotltd/a-10-mb-markdown-to-html-service-in-rust-with-pulldown-cmark-amd
+<!-- /sen-publish:links -->
